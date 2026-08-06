@@ -1,46 +1,60 @@
 # Planit — Launch Webpage
 
-Static landing page for [Planit](https://www.getplanit.app/), a social planning app by Buildit Labs.
+Static landing + SEO pages for [Planit](https://www.getplanit.app/), by Buildit Labs.
 
 ## Features
 
-- Responsive design with custom CSS (no build step)
-- Waitlist form via [Formspree](https://formspree.io)
-- Spanish / English language switcher
-- Legal content via in-page modals (`legal.js`, EN/ES with English fallback)
-- SEO: structured data, sitemap, Open Graph (`assets/og-image.jpg`)
+- Responsive landing (waitlist via Formspree)
+- Spanish / multi-language switcher on the home page
+- Legal pages at `/privacidad/` and `/terminos/` (indexed)
+- Money pages, blog guides, and free tools (SEO sprint)
+- Structured data, sitemap, Open Graph
 
 ## Project structure
 
-| File | Purpose |
+| Path | Purpose |
 |------|---------|
-| `index.html` | Main landing page |
-| `index.css` | Styles |
-| `site.js` | i18n, form, interactions |
-| `legal.js` | Legal modal content (EN/ES) |
-| `manifest.json` | Web app manifest |
-| `sitemap.xml` | Search engine sitemap |
-| `assets/og-image.jpg` | Open Graph / Twitter preview (1200×800) |
-| `assets/icon-48.png` | Favicon for Google Search (circular-safe monogram) |
-| `assets/icon.png` | PWA / high-res icon (512×512) |
+| `index.html` | Home / waitlist landing |
+| `index.css` / `site.js` / `legal.js` | Landing styles, i18n, legal modals |
+| `content.css` / `content.js` | Shared styles/scripts for SEO pages |
+| `scripts/build-seo-pages.mjs` | Regenerates money/blog/tool pages |
+| `organizar-*/`, `dividir-gastos/`, … | Money pages |
+| `blog/` | Guides |
+| `herramientas/` | Free web tools |
+| `privacidad/`, `terminos/` | Legal (static ES) |
+| `sitemap.xml` | Search sitemap |
 
 ## Local preview
-
-Open `index.html` in a browser, or serve the folder:
 
 ```bash
 python3 -m http.server 8080
 ```
 
+Open http://localhost:8080
+
+## Regenerate SEO pages
+
+```bash
+node scripts/build-seo-pages.mjs
+```
+
+Then re-embed legal if needed (Spanish static from `legal.js`):
+
+```bash
+node -e "/* see scripts; or re-run the legal embed snippet in README history */"
+```
+
+Prefer editing copy in `scripts/build-seo-pages.mjs` and regenerating.
+
 ## Deploy
 
-Hosted on **GitHub Pages** at `www.getplanit.app` (see `CNAME`).
+**GitHub Pages** → `www.getplanit.app` (`CNAME`). Push to `main`.
 
-Push to `main` to deploy. After changes, submit the sitemap in [Google Search Console](https://search.google.com/search-console).
+After deploy: resubmit sitemap in [Google Search Console](https://search.google.com/search-console).
 
 ## Configuration
 
-Edit `site.js`:
+In `site.js`:
 
-- `formspreeEndpoint` — your Formspree form URL
-- `contactEmail` / `supportEmail` — contact address shown in errors
+- `formspreeEndpoint`
+- `contactEmail` / `supportEmail`

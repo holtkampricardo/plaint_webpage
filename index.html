@@ -1,26 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Planit — App para organizar planes con amigos | getplanit.app</title>
-  <meta name="description" content="Planit es la app para organizar planes con amigos: encuestas, actividades, gastos, invitaciones con código o QR, chat, asistente MIA y recordatorios. Próximamente en iOS y Android.">
-  <meta name="keywords" content="Planit, getplanit, planit app, getplanit.app, organizar planes, planes con amigos, encuestas, gastos compartidos, chat, MIA, QR, app iOS, app Android">
+  <title>Planit — App para organizar planes y viajes con amigos | Encuestas, gastos y chat</title>
+  <meta name="description" content="Organiza planes y viajes con amigos sin caos de WhatsApp: vota fechas y lugares, reparte gastos, invita con QR y chatea en el plan. Lista de espera iOS y Android — getplanit.app">
+  <meta name="keywords" content="Planit, organizar planes con amigos, organizar viaje con amigos, dividir gastos, encuesta fechas, alternativa Doodle, alternativa Tricount, gastos compartidos, MIA">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Buildit Labs">
   <meta name="application-name" content="Planit">
   <meta name="apple-mobile-web-app-title" content="Planit">
   <link rel="canonical" href="https://www.getplanit.app/">
+  <link rel="alternate" hreflang="es-ES" href="https://www.getplanit.app/">
+  <link rel="alternate" hreflang="x-default" href="https://www.getplanit.app/">
   <link rel="manifest" href="./manifest.json">
   <meta property="og:site_name" content="Planit">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:locale:alternate" content="pt_PT">
   <meta property="og:locale:alternate" content="it_IT">
-  <meta property="og:title" content="Planit — Organiza planes con amigos">
-  <meta property="og:description" content="Planit te ayuda a coordinar viajes, cenas y eventos: encuestas, gastos, invitaciones, chat y MIA. App en desarrollo para iOS y Android.">
+  <meta property="og:title" content="Planit — Organiza planes y viajes con amigos">
+  <meta property="og:description" content="Vota fechas, reparte gastos e invita al grupo sin perderte en WhatsApp. App en desarrollo para iOS y Android.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.getplanit.app/">
   <meta property="og:image" content="https://www.getplanit.app/assets/og-image.jpg">
@@ -139,7 +141,39 @@
             "name": "¿Qué datos recoge la web de Planit?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Solo tu email si te apuntas a la lista de espera. No vendemos tus datos. Consulta la Política de Privacidad en getplanit.app."
+              "text": "Solo tu email si te apuntas a la lista de espera. No vendemos tus datos. Consulta la Política de Privacidad en getplanit.app/privacidad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Planit sustituye a WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. WhatsApp sigue para hablar; Planit es donde vive el plan: votaciones, actividades y gastos, para no perderlo en el hilo del grupo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sirve para dividir gastos de un viaje?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Puedes registrar gastos compartidos, ver quién debe a quién y saldar cuentas al final del viaje o de la quedada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo hacer encuestas de fechas como en Doodle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Planit incluye encuestas de fecha y lugar con cierre de decisión, dentro del mismo plan (no solo un enlace suelto)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es una app de planes públicos o para conocer gente?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Planit está pensado para grupos privados de amigos. No es un marketplace ni una red de descubrimiento local."
             }
           }
         ]
@@ -162,7 +196,8 @@
       <a href="#process" data-lang="nav-process">Cómo funciona</a>
       <a href="#compare" data-lang="nav-compare">Por qué</a>
       <a href="#faq" data-lang="nav-faq">FAQ</a>
-      <button type="button" class="modal-link nav-legal-link" data-type="privacy" data-lang="nav-privacy">Privacidad</button>
+      <a href="./blog/" data-lang="nav-guides">Guías</a>
+      <a href="./privacidad/" data-lang="nav-privacy">Privacidad</a>
     </nav>
     <div class="header-actions">
       <a href="#cta" class="btn-primary btn-sm" data-lang="notify-me">Avísame</a>
@@ -175,7 +210,8 @@
       <a href="#process" data-lang="nav-process">Cómo funciona</a>
       <a href="#compare" data-lang="nav-compare">Por qué</a>
       <a href="#faq" data-lang="nav-faq">FAQ</a>
-      <button type="button" class="modal-link nav-legal-link" data-type="privacy" data-lang="nav-privacy">Privacidad</button>
+      <a href="./blog/" data-lang="nav-guides">Guías</a>
+      <a href="./privacidad/" data-lang="nav-privacy">Privacidad</a>
       <a href="#cta" data-lang="notify-me">Avísame</a>
     </nav>
   </div>
@@ -203,7 +239,7 @@
 
     <div class="container hero-layout">
       <div class="hero-copy">
-        <h1 class="hero-title" id="hero-title" data-lang-words="hero-title">Organiza planes con amigos de forma fácil y divertida</h1>
+        <h1 class="hero-title" id="hero-title" data-lang-words="hero-title">Organiza planes y viajes con amigos sin el caos del grupo</h1>
 
         <p class="hero-subtitle reveal reveal-delay-1">
           <span data-lang="hero-subtitle-prefix">Coordina</span>
@@ -645,7 +681,23 @@
         </details>
         <details class="faq-item reveal reveal-delay-3">
           <summary data-lang="faq-q4">¿Qué datos recoge esta web?</summary>
-          <p data-lang="faq-a4">Solo tu email si te apuntas a la lista de espera. No vendemos tus datos. Consulta nuestra Política de Privacidad.</p>
+          <p data-lang="faq-a4">Solo tu email si te apuntas a la lista de espera. No vendemos tus datos. Consulta nuestra <a href="./privacidad/">Política de Privacidad</a>.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-lang="faq-q5">¿Planit sustituye a WhatsApp?</summary>
+          <p data-lang="faq-a5">No. WhatsApp sigue para hablar; Planit es donde vive el plan: votaciones, actividades y gastos.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-lang="faq-q6">¿Sirve para dividir gastos de un viaje?</summary>
+          <p data-lang="faq-a6">Sí. Registráis gastos, veis quién debe a quién y saldáis cuentas. Más detalle en <a href="./dividir-gastos/">dividir gastos</a>.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-lang="faq-q7">¿Puedo hacer encuestas de fechas como en Doodle?</summary>
+          <p data-lang="faq-a7">Sí, con cierre de decisión dentro del mismo plan. Ver <a href="./encuestas-fechas/">encuestas de fechas</a>.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary data-lang="faq-q8">¿Es para planes públicos o conocer gente?</summary>
+          <p data-lang="faq-a8">No. Planit es para grupos privados de amigos, no un marketplace ni discovery local.</p>
         </details>
       </div>
     </div>
@@ -700,14 +752,41 @@
 <footer class="site-footer band-light">
   <div class="container">
     <div class="footer-top">
-      <nav class="footer-nav" aria-label="Legal">
-        <button type="button" class="modal-link" data-type="terms" data-lang="footer-terms">Términos</button>
+      <nav class="footer-nav" data-lang-aria="footer-explore-aria" aria-label="Explorar" style="flex-wrap:wrap;justify-content:center;gap:.35rem .75rem;max-width:52rem;margin:0 auto 1rem">
+        <a href="./organizar-planes-con-amigos/" data-lang="footer-explore-plans">Organizar planes</a>
         <span class="sep" aria-hidden="true">·</span>
-        <button type="button" class="modal-link" data-type="privacy" data-lang="footer-privacy">Privacidad</button>
+        <a href="./organizar-viaje-con-amigos/" data-lang="footer-explore-trip">Viaje</a>
         <span class="sep" aria-hidden="true">·</span>
-        <button type="button" class="modal-link" data-type="legal" data-lang="footer-legal">Aviso Legal</button>
+        <a href="./organizar-despedida/" data-lang="footer-explore-farewell">Despedida</a>
         <span class="sep" aria-hidden="true">·</span>
-        <button type="button" class="modal-link" data-type="cookies" data-lang="footer-cookies">Cookies</button>
+        <a href="./organizar-quedada/" data-lang="footer-explore-meetup">Quedada</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./organizar-finde/" data-lang="footer-explore-weekend">Finde</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./dividir-gastos/" data-lang="footer-explore-expenses">Gastos</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./encuestas-fechas/" data-lang="footer-explore-polls">Encuestas</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./mia-asistente-ia/" data-lang="footer-explore-mia">MIA</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./herramientas/mensaje-whatsapp/" data-lang="footer-explore-whatsapp">WhatsApp</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./blog/" data-lang="footer-explore-guides">Guías</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./soporte/" data-lang="footer-explore-support">Soporte</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./que-es-planit/" data-lang="footer-explore-about">Qué es Planit</a>
+      </nav>
+      <nav class="footer-nav" data-lang-aria="footer-legal-aria" aria-label="Legal">
+        <a href="./terminos/" data-lang="footer-terms">Términos</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./privacidad/" data-lang="footer-privacy">Privacidad</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./aviso-legal/" data-lang="footer-legal">Aviso Legal</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./cookies/" data-lang="footer-cookies">Cookies</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="./soporte/" data-lang="footer-explore-support">Soporte</a>
         <span class="sep" aria-hidden="true">·</span>
         <a href="mailto:hello@getplanit.app" data-lang="footer-contact">Contacto</a>
       </nav>
